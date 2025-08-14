@@ -1,0 +1,69 @@
+[
+    {
+        "nome": "Victor Manuel",
+        "cpf": "987.654.321-00",
+        "email": "victormanuel@gmail.com",
+        "senha": "1234567",
+        "data_nasc": "13/09/2006",
+        "transferencias": [
+            [
+                "56020406",
+                "-R$ 200",
+                "2025-05-30",
+                "Deposito em conta corrente",
+                "caio matheus"
+            ],
+            [
+                "56020406",
+                "-R$ 200",
+                "2025-05-30 21:31:58.665532",
+                "Deposito em conta corrente",
+                "caio matheus"
+            ]
+        ],
+        "foto_perfil": {
+            "avatar": "src/view/assets/default_photos/avatar_3_4.png"
+        },
+        "numero_conta": "44886434",
+        "saldo": "4200.000"
+    },
+    {
+        "nome": "caio matheus",
+        "cpf": "123.456.789-01",
+        "email": "caiomatheus@gmail.com",
+        "senha": "123456",
+        "data_nasc": "13/09/2006",
+        "transferencias": [
+            [
+                "44886434",
+                "+200",
+                "2025-05-30"
+            ],
+            [
+                "44886434",
+                "+R$ 200",
+                "2025-05-30",
+                "Deposito em conta corrente"
+            ],
+            [
+                "44886434",
+                "+R$ 200",
+                "2025-05-30",
+                "Deposito em conta corrente",
+                "handrey luciano de carvalho gama filho"
+            ],
+            [
+                "44886434",
+                "+R$ 200",
+                "2025-05-30 21:31:58.665617",
+                "Deposito em conta corrente",
+                "handrey luciano de carvalho gama filho"
+            ]
+        ],
+        "foto_perfil": {
+            "avatar": "src/view/assets/default_photos/avatar_0_2.png"
+        },
+        "numero_conta": "56020406",
+        "saldo": "5800.000"
+    }
+]
